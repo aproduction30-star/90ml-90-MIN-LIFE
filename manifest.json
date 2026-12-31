@@ -1,0 +1,10 @@
+{
+  "name": "90ML — 90 Mins, Life Changing App",
+  "short_name": "90ML",
+  "description": "A forest-inspired focus timer and personal reminder app.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f2e8",
+  "theme_color": "#173d2b",
+  "icons": []
+}
